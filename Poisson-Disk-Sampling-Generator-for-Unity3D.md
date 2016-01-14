@@ -2,10 +2,10 @@ Welcome to the PoissonDiskGeneratorForUnity wiki!
 
 This Unity C# script generates Poisson Disk sampling for general purpose.
 
-The algorithm in this script follows paper:
+The algorithm in this script follows paper:\n
 "Fast Poisson Disk Sampling in Arbitrary Dimensions." Robert Bridson. ACM SIGGRAPH 2007
 
-About Poisson disc and supersampling:
+About Poisson disc and supersampling:\n
 https://en.wikipedia.org/wiki/Supersampling#Poisson_disc
 
 How to use:
